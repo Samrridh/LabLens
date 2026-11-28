@@ -1,0 +1,103 @@
+[
+  {
+    "id": "multimeter",
+    "instrument": "Digital multimeter",
+    "code": "ECE-DEMO-01",
+    "title": "Ohm’s law verification",
+    "objective": "Measure voltage at different currents and compare the measured resistance with the resistor’s nominal value.",
+    "equipment": "Digital multimeter, resistor, low-voltage DC supply, breadboard",
+    "steps": [
+      "With power disconnected, assemble the resistor circuit following your instructor’s diagram.",
+      "At each assigned setting, record the voltage across the resistor and the current through it.",
+      "Plot voltage against current. Compare the slope with the nominal resistance."
+    ],
+    "observations": "Supply setting, measured voltage, measured current, calculated resistance",
+    "keywords": [
+      "multimeter",
+      "true rms",
+      "autorange"
+    ],
+    "about": "Measures quantities such as voltage, current, and resistance."
+  },
+  {
+    "id": "oscilloscope",
+    "instrument": "Oscilloscope",
+    "code": "ECE-DEMO-02",
+    "title": "Waveform amplitude and frequency",
+    "objective": "Measure a test waveform’s peak-to-peak voltage, period, and frequency on an oscilloscope.",
+    "equipment": "Oscilloscope, function generator, compatible probe or cable",
+    "steps": [
+      "Connect the instructor-approved low-voltage test signal to the oscilloscope input.",
+      "Adjust the horizontal and vertical scales until several periods are visible.",
+      "Count divisions to calculate the period and peak-to-peak voltage. Compare frequency with the generator setting."
+    ],
+    "observations": "Time/div, volts/div, period, frequency, peak-to-peak voltage",
+    "keywords": [
+      "oscilloscope",
+      "timebase",
+      "time/div",
+      "volts/div",
+      "trigger"
+    ],
+    "about": "Plots voltage over time to show a signal’s shape and timing."
+  },
+  {
+    "id": "power-supply",
+    "instrument": "DC power supply",
+    "code": "ECE-DEMO-03",
+    "title": "Constant voltage and current limiting",
+    "objective": "Observe how the supply display changes when an instructor-approved load reaches the current limit.",
+    "equipment": "Current-limited bench supply, approved load, multimeter",
+    "steps": [
+      "With the output disabled, configure the voltage and current limit specified by your instructor.",
+      "Connect the assigned load and enable the output under supervision.",
+      "Record the display readings and whether each setting produces constant-voltage or constant-current operation."
+    ],
+    "observations": "Set voltage, current limit, displayed voltage and current, CV/CC indication",
+    "keywords": [
+      "power supply",
+      "constant voltage",
+      "constant current"
+    ],
+    "about": "Provides adjustable DC voltage and lets you set a current limit. The V and A displays show voltage and current values."
+  },
+  {
+    "id": "function-generator",
+    "instrument": "Function generator",
+    "code": "ECE-DEMO-04",
+    "title": "Signal generation and waveform comparison",
+    "objective": "Generate sine, square, and triangle waves and compare the settings with oscilloscope readings.",
+    "equipment": "Function generator, oscilloscope, compatible cable",
+    "steps": [
+      "Select a sine wave and apply the instructor’s frequency and amplitude settings.",
+      "Compare the measured shape, frequency, and amplitude with the generator display.",
+      "Repeat for square and triangle waves and record any differences."
+    ],
+    "observations": "Waveform type, set frequency, measured frequency, peak-to-peak voltage",
+    "keywords": [
+      "function generator",
+      "waveform generator",
+      "arbitrary waveform",
+      "duty cycle"
+    ],
+    "about": "Produces test signals such as sine, square, and triangle waves."
+  },
+  {
+    "id": "breadboard",
+    "instrument": "Breadboard circuit",
+    "code": "ECE-DEMO-05",
+    "title": "LED series circuit",
+    "objective": "Identify the LED, current-limiting resistor, and ground jumper and inspect the return connection.",
+    "equipment": "Breadboard, red LED, 330 Ω resistor, jumpers, low-voltage DC supply",
+    "steps": [
+      "Open the circuit workspace and follow the lab guide.",
+      "With power disconnected, check the LED orientation and the jumper connection to the negative rail.",
+      "Inspect the marked jumper in the scanner and record the LED voltage after your circuit is verified."
+    ],
+    "observations": "Jumper position, LED voltage, circuit finding",
+    "keywords": [
+      "breadboard"
+    ],
+    "about": "Lets you build and change a circuit without soldering."
+  }
+]
